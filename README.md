@@ -1,63 +1,31 @@
-# Six Days of Snow 日本語化パッチ
-
-
+Six Days of Snow 日本語化パッチ
 
 無料ノベルゲーム『Six Days of Snow』の非公式日本語化パッチです。
-
 作者 ebi-hime さんの許可を得て配布しています。
 
-
-
 本編・エピローグ・メニュー・設定・作者ノートまで日本語化しています。
-
 翻訳は英語原文から行いました。
 
-
-
-## 入れ方
-
-
-
-1. [Releases](../../releases) から最新の zip をダウンロードします
-
-2. zip の中身を、`Six Days of Snow.exe` があるフォルダに展開します
-
-3. ゲームを起動し、初回起動時の言語選択、または設定画面の LANGUAGE から「日本語」を選んでください
-
-
+入れ方
+1. Releases から最新の zip をダウンロードします
+2. ゲームのフォルダは、Steamライブラリでゲームを右クリック→「管理」→「ローカルファイルを閲覧」で開けます
+3. zip の中身を、Six Days of Snow.exe があるフォルダに展開します
+4. ゲームを起動し、初回起動時の言語選択、または設定画面の LANGUAGE から「日本語」を選んでください
 
 元のファイルは上書きしません。
 
-
-
-## 消し方
-
-
+消し方
 
 game フォルダ内の次のものを消すと元に戻ります。
 
-
-
-- `zzz_japanese_patch.rpy`（と `.rpyc` ができていればそれも）
-
-- `tl/japanese` フォルダ
-
-- `fonts` フォルダ
-
-
-
-## フォント
-
-
+- zzz_japanese_patch.rpy（と .rpyc ができていればそれも）
+- tl/japanese フォルダ
+- fonts フォルダ
+フォント
 
 しっぽり明朝 B1（SIL Open Font License 1.1）
+ライセンス文は game/fonts/OFL-ShipporiMinchoB1.txt に同梱しています。
 
-ライセンス文は `game/fonts/OFL-ShipporiMinchoB1.txt` に同梱しています。
-
-
-
-## 注意
-
-
+注意
 
 非公式パッチです。ゲーム本体のアップデートで動かなくなる場合があります。
