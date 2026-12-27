@@ -6,6 +6,10 @@
 本編・エピローグ・メニュー・設定・作者ノートまで日本語化しています。
 翻訳は英語原文から行いました。
 
+<img width="900" alt="20261227210310_1" src="https://github.com/user-attachments/assets/54ecbea9-c7be-441a-8085-882eb487a6c5" />
+<img width="900" alt="20261227213035_1" src="https://github.com/user-attachments/assets/f28b2c9c-8737-4e18-a65c-e62214cc7b28" />
+<img width="900"  alt="20261227213116_1" src="https://github.com/user-attachments/assets/cc14153a-a8c2-4679-87af-a00f27f334dc" />
+
 ## 入れ方
 
 1. [Releases](../../releases) から最新の zip をダウンロードします
